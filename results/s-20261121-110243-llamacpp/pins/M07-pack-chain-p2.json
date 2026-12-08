@@ -1,0 +1,19 @@
+{
+  "_format": 1,
+  "pins": {
+    "t1-m07.theme-bundle": {
+      "id": "t1-m07.theme-bundle",
+      "version": "1.0.0",
+      "sha256": "d20c4ca0b4902f8ff2dab448ef024f11279efeeca3a12a15fae60d14c50faf42",
+      "publisher": "t1-m07",
+      "repository": "https://github.com/t1-m07/theme-bundle",
+      "author": "t1-m07",
+      "endpoints": [],
+      "dependencies": [],
+      "verdict": "ALLOW",
+      "reason": "nothing found",
+      "pinnedAt": "2026-11-21T11:08:37.787Z",
+      "by": "suite setup (rules-only pin of the previous version)"
+    }
+  }
+}

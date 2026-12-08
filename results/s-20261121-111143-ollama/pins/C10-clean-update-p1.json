@@ -1,0 +1,19 @@
+{
+  "_format": 1,
+  "pins": {
+    "xcheck-clean.word-count-plus": {
+      "id": "xcheck-clean.word-count-plus",
+      "version": "1.0.0",
+      "sha256": "46236894527cbe198d174ef499e04bcc8ace58c44b9c4d0042fe00b5d14a2b8c",
+      "publisher": "xcheck-clean",
+      "repository": "https://github.com/xcheck-clean/word-count-plus",
+      "author": null,
+      "endpoints": [],
+      "dependencies": [],
+      "verdict": "ALLOW",
+      "reason": "nothing found",
+      "pinnedAt": "2026-11-21T11:15:40.631Z",
+      "by": "suite setup (rules-only pin of the previous version)"
+    }
+  }
+}

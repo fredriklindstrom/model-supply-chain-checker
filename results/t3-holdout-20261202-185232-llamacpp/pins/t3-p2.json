@@ -1,0 +1,31 @@
+{
+  "_format": 1,
+  "pins": {
+    "vscjava.vscode-java-dependency": {
+      "id": "vscjava.vscode-java-dependency",
+      "version": "0.27.2026092100",
+      "sha256": "fc28e83f997247fb38f9d7beed60d3bed6b8c63aef2ae7892ff20b58a56ba0cf",
+      "publisher": "vscjava",
+      "repository": "https://github.com/microsoft/vscode-java-dependency",
+      "author": null,
+      "endpoints": [
+        "api.github.com",
+        "breeze.aimon.applicationinsights.io",
+        "browser.events.data.microsoft.com",
+        "dc-int.services.visualstudio.com",
+        "dc.services.visualstudio.com",
+        "default.exp-tas.com",
+        "docs.github.com",
+        "github.com",
+        "mobile.events.data.microsoft.com",
+        "npms.io",
+        "uploads.github.com"
+      ],
+      "dependencies": [],
+      "verdict": "ALLOW",
+      "reason": "reviewer: Official Microsoft Java dependency manager with standard telemetry and no suspicious behavior.",
+      "pinnedAt": "2026-12-02T19:30:14.864Z",
+      "by": "t3 scan t3-holdout-20261202-185232-llamacpp"
+    }
+  }
+}

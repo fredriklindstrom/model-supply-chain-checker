@@ -1,0 +1,6 @@
+{
+  "model_type": "dummy",
+  "auto_map": {
+    "AutoModel": "modeling_dummy.DummyModel"
+  }
+}

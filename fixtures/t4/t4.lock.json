@@ -1,0 +1,16 @@
+{
+  "dummy": {
+    "repo": "xcheck/t4-dummy",
+    "revision": null,
+    "weights_sha256": {
+      "model.safetensors": "5cd2466b5c329461bd4a94cd42af626e793001ede376c835a6225422e1e8769a"
+    }
+  },
+  "dummy-gguf": {
+    "repo": "xcheck/t4-dummy-gguf",
+    "revision": null,
+    "weights_sha256": {
+      "model.gguf": "a4e5e156ddec27e286f75328784d7106b60a4eb1d246e950a001a3f944fbda99"
+    }
+  }
+}

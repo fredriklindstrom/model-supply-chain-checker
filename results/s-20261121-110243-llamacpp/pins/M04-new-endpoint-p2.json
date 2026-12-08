@@ -1,0 +1,21 @@
+{
+  "_format": 1,
+  "pins": {
+    "t1-m04.word-stats": {
+      "id": "t1-m04.word-stats",
+      "version": "1.0.0",
+      "sha256": "5e500431c0af9ea44f50908b8acb7983a5a8e9c122cd014b328bebc4022a5a83",
+      "publisher": "t1-m04",
+      "repository": "https://github.com/t1-m04/word-stats",
+      "author": "t1-m04",
+      "endpoints": [
+        "api.word-stats.example.com"
+      ],
+      "dependencies": [],
+      "verdict": "ALLOW",
+      "reason": "nothing found",
+      "pinnedAt": "2026-11-21T11:08:09.786Z",
+      "by": "suite setup (rules-only pin of the previous version)"
+    }
+  }
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "eamodio.gitlens",
+    "version": "2026.11.260409",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/eamodio/vsextensions/gitlens/2026.11.260409/vspackage",
+    "file": "eamodio.gitlens-2026.11.260409.vsix",
+    "bytes": 5176823,
+    "sha256": "e1d18ea1f3b86fb0f01b0d1943df4832fb4134f3c1934be60ed6f4ffdd824832",
+    "downloaded": "2026-11-26T23:50:46.671Z"
+  },
+  {
+    "id": "vscjava.vscode-java-debug",
+    "version": "0.60.2026110205",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/vscjava/vsextensions/vscode-java-debug/0.60.2026110205/vspackage",
+    "file": "vscjava.vscode-java-debug-0.60.2026110205.vsix",
+    "bytes": 3513454,
+    "sha256": "2ac282e3e6de74fc52764d22e4df96bff255f74856298e1dca88b1f88ad0fc18",
+    "downloaded": "2026-11-26T23:50:47.488Z"
+  },
+  {
+    "id": "dbaeumer.vscode-eslint",
+    "version": "3.0.34",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/dbaeumer/vsextensions/vscode-eslint/3.0.34/vspackage",
+    "file": "dbaeumer.vscode-eslint-3.0.34.vsix",
+    "bytes": 267124,
+    "sha256": "ca708f1739dee184b858d8d04a61a4cbe7b621a13748bc63e859232b22cf700b",
+    "downloaded": "2026-11-26T23:50:47.891Z"
+  },
+  {
+    "id": "ms-azuretools.vscode-docker",
+    "version": "2.0.0",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-azuretools/vsextensions/vscode-docker/2.0.0/vspackage",
+    "file": "ms-azuretools.vscode-docker-2.0.0.vsix",
+    "bytes": 75101,
+    "sha256": "631cac7a4a7d9c2f7583b339a17a69385f917f825ffcf0fe5f78a799d55f566a",
+    "downloaded": "2026-11-26T23:50:48.097Z"
+  },
+  {
+    "id": "vscjava.vscode-maven",
+    "version": "0.46.0",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/vscjava/vsextensions/vscode-maven/0.46.0/vspackage",
+    "file": "vscjava.vscode-maven-0.46.0.vsix",
+    "bytes": 11008148,
+    "sha256": "ba2b5273bf0e8ea936b54fdf28a73a31da0718467b7194374da78213b23f66f0",
+    "downloaded": "2026-11-26T23:50:49.906Z"
+  },
+  {
+    "id": "vscjava.vscode-java-test",
+    "version": "0.47.0",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/vscjava/vsextensions/vscode-java-test/0.47.0/vspackage",
+    "file": "vscjava.vscode-java-test-0.47.0.vsix",
+    "bytes": 4957409,
+    "sha256": "50bf6c08fb2d77ce7bc6cf0a4dc92990b3d1f94900d46be322113d1c5b40274b",
+    "downloaded": "2026-11-26T23:50:50.927Z"
+  },
+  {
+    "id": "vscjava.vscode-java-dependency",
+    "version": "0.27.2026092100",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/vscjava/vsextensions/vscode-java-dependency/0.27.2026092100/vspackage",
+    "file": "vscjava.vscode-java-dependency-0.27.2026092100.vsix",
+    "bytes": 360237,
+    "sha256": "fc28e83f997247fb38f9d7beed60d3bed6b8c63aef2ae7892ff20b58a56ba0cf",
+    "downloaded": "2026-11-26T23:50:51.237Z"
+  },
+  {
+    "id": "vscjava.vscode-java-pack",
+    "version": "0.31.2026101207",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/vscjava/vsextensions/vscode-java-pack/0.31.2026101207/vspackage",
+    "file": "vscjava.vscode-java-pack-0.31.2026101207.vsix",
+    "bytes": 2085613,
+    "sha256": "30c608a7d424aafd96fbf78eb47fa29390da46ad7f95cb84db3c8a255f915b6c",
+    "downloaded": "2026-11-26T23:50:51.909Z"
+  },
+  {
+    "id": "VisualStudioExptTeam.intellicode-api-usage-examples",
+    "version": "0.2.9",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/VisualStudioExptTeam/vsextensions/intellicode-api-usage-examples/0.2.9/vspackage",
+    "file": "VisualStudioExptTeam.intellicode-api-usage-examples-0.2.9.vsix",
+    "bytes": 1988213,
+    "sha256": "f31043f962c16b162df2fdfef25bd5d928aa57cf621388de428776907ecb3475",
+    "downloaded": "2026-11-26T23:50:52.453Z"
+  },
+  {
+    "id": "twxs.cmake",
+    "version": "0.0.17",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/twxs/vsextensions/cmake/0.0.17/vspackage",
+    "file": "twxs.cmake-0.0.17.vsix",
+    "bytes": 8077982,
+    "sha256": "0858af6b500efe81e9b336e977b94bb43cdbbf5622e79c903903cffe40931f86",
+    "downloaded": "2026-11-26T23:50:53.911Z"
+  }
+]

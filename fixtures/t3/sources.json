@@ -1,0 +1,202 @@
+[
+  {
+    "id": "ms-python.python",
+    "version": "2026.11.2026110601",
+    "platform": "darwin-arm64",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-python/vsextensions/python/2026.11.2026110601/vspackage?targetPlatform=darwin-arm64",
+    "file": "ms-python.python-2026.11.2026110601@darwin-arm64.vsix",
+    "bytes": 9237927,
+    "sha256": "fdbf6ddf07f7e3351a54055c60a3bb73905abe8a5e0d217189a5e78cf5737e74",
+    "downloaded": "2026-11-21T21:53:30.125Z"
+  },
+  {
+    "id": "ms-python.vscode-pylance",
+    "version": "2026.4.101",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-python/vsextensions/vscode-pylance/2026.4.101/vspackage",
+    "file": "ms-python.vscode-pylance-2026.4.101.vsix",
+    "bytes": 33537462,
+    "sha256": "8adba9fecccd4684a0968c54894f0617940f1b2685b6b59db0a8472d1cfb2520",
+    "downloaded": "2026-11-21T21:53:34.989Z"
+  },
+  {
+    "id": "ms-python.debugpy",
+    "version": "2026.7.13161024",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-python/vsextensions/debugpy/2026.7.13161024/vspackage",
+    "file": "ms-python.debugpy-2026.7.13161024.vsix",
+    "bytes": 8827334,
+    "sha256": "24c3eeee37bf66a62a98c36254f07c3f74eeba4b995d4bcc17973ad2240f9ccf",
+    "downloaded": "2026-11-21T21:53:36.612Z"
+  },
+  {
+    "id": "ms-toolsai.jupyter",
+    "version": "2026.6.2026071501",
+    "platform": "darwin-arm64",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-toolsai/vsextensions/jupyter/2026.6.2026071501/vspackage?targetPlatform=darwin-arm64",
+    "file": "ms-toolsai.jupyter-2026.6.2026071501@darwin-arm64.vsix",
+    "bytes": 7187034,
+    "sha256": "e10839a48fcaa255433a0e298fb2431188be68867fafdd9ed35c965d93236167",
+    "downloaded": "2026-11-21T21:53:37.844Z"
+  },
+  {
+    "id": "ms-vscode.cpptools",
+    "version": "1.35.6",
+    "platform": "darwin-arm64",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-vscode/vsextensions/cpptools/1.35.6/vspackage?targetPlatform=darwin-arm64",
+    "file": "ms-vscode.cpptools-1.35.6@darwin-arm64.vsix",
+    "bytes": 93903849,
+    "sha256": "34d28ec78819bf086e463b4f3f0199c04e4d2f389f632005aea99906045ecf0a",
+    "downloaded": "2026-11-21T21:53:51.587Z"
+  },
+  {
+    "id": "ms-toolsai.jupyter-keymap",
+    "version": "1.1.2",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-toolsai/vsextensions/jupyter-keymap/1.1.2/vspackage",
+    "file": "ms-toolsai.jupyter-keymap-1.1.2.vsix",
+    "bytes": 80766,
+    "sha256": "f412f2059cd9d19e90434e504b114960d6666437393b7798902c5efd4b262b0b",
+    "downloaded": "2026-11-21T21:53:51.852Z"
+  },
+  {
+    "id": "ms-toolsai.jupyter-renderers",
+    "version": "1.3.2025062701",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-toolsai/vsextensions/jupyter-renderers/1.3.2025062701/vspackage",
+    "file": "ms-toolsai.jupyter-renderers-1.3.2025062701.vsix",
+    "bytes": 7723448,
+    "sha256": "cfa5e3708d66877fceb7cd8d25011506c14138f914eefc54b95d4c700a62de0c",
+    "downloaded": "2026-11-21T21:53:53.267Z"
+  },
+  {
+    "id": "ritwickdey.LiveServer",
+    "version": "5.7.10",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ritwickdey/vsextensions/LiveServer/5.7.10/vspackage",
+    "file": "ritwickdey.LiveServer-5.7.10.vsix",
+    "bytes": 5545669,
+    "sha256": "0f8ef819d4c2007f1bfb3b8efb533e72796e29f06fee600c76d1fb17befb5b95",
+    "downloaded": "2026-11-21T21:53:54.374Z"
+  },
+  {
+    "id": "GitHub.copilot-chat",
+    "version": "0.48.1",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/GitHub/vsextensions/copilot-chat/0.48.1/vspackage",
+    "file": "GitHub.copilot-chat-0.48.1.vsix",
+    "bytes": 20337888,
+    "sha256": "7852df60c171be0b59b66c0bb317e778c8c3e233a0f3f524d04bbfebe03aa1d6",
+    "downloaded": "2026-11-21T21:53:57.410Z"
+  },
+  {
+    "id": "GitHub.copilot",
+    "version": "1.388.0",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/GitHub/vsextensions/copilot/1.388.0/vspackage",
+    "file": "GitHub.copilot-1.388.0.vsix",
+    "bytes": 19900756,
+    "sha256": "ed18caf3e3cd23eac8b9141f0b0a6fb30022cfdf7575a7113b6a9885cbf5be19",
+    "downloaded": "2026-11-21T21:54:00.545Z"
+  },
+  {
+    "id": "esbenp.prettier-vscode",
+    "version": "12.4.0",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/esbenp/vsextensions/prettier-vscode/12.4.0/vspackage",
+    "file": "esbenp.prettier-vscode-12.4.0.vsix",
+    "bytes": 3643663,
+    "sha256": "46d22a567b35ebe5bdffd7280457742cd67e65d7e1b250bb775ab2be86479a42",
+    "downloaded": "2026-11-21T21:54:01.444Z"
+  },
+  {
+    "id": "ms-toolsai.vscode-jupyter-cell-tags",
+    "version": "0.1.9",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-toolsai/vsextensions/vscode-jupyter-cell-tags/0.1.9/vspackage",
+    "file": "ms-toolsai.vscode-jupyter-cell-tags-0.1.9.vsix",
+    "bytes": 180054,
+    "sha256": "5ce0db15b3abda4053cc573426d8e20d47020c15f51dde2e6a396297b9a1a8f6",
+    "downloaded": "2026-11-21T21:54:01.701Z"
+  },
+  {
+    "id": "ms-toolsai.vscode-jupyter-slideshow",
+    "version": "0.1.6",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-toolsai/vsextensions/vscode-jupyter-slideshow/0.1.6/vspackage",
+    "file": "ms-toolsai.vscode-jupyter-slideshow-0.1.6.vsix",
+    "bytes": 174428,
+    "sha256": "7e7b0caeb718773e81cd458c77da403901938e6b446d07a85581b6d155b10ac3",
+    "downloaded": "2026-11-21T21:54:01.986Z"
+  },
+  {
+    "id": "ms-python.vscode-python-envs",
+    "version": "1.45.2026112001",
+    "platform": "darwin-arm64",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-python/vsextensions/vscode-python-envs/1.45.2026112001/vspackage?targetPlatform=darwin-arm64",
+    "file": "ms-python.vscode-python-envs-1.45.2026112001@darwin-arm64.vsix",
+    "bytes": 4312569,
+    "sha256": "a41958bc934d06bc9d715f7d240fccde9d77416e38fe5a82cea2bd4131321e0b",
+    "downloaded": "2026-11-21T21:54:02.928Z"
+  },
+  {
+    "id": "ms-vscode.cmake-tools",
+    "version": "1.26.0",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-vscode/vsextensions/cmake-tools/1.26.0/vspackage",
+    "file": "ms-vscode.cmake-tools-1.26.0.vsix",
+    "bytes": 6924566,
+    "sha256": "685a949f98f1fcad329b1e1cd17c56ca00c2e1c66759d90f4ac526d394f3cd0c",
+    "downloaded": "2026-11-21T21:54:04.281Z"
+  },
+  {
+    "id": "VisualStudioExptTeam.vscodeintellicode",
+    "version": "1.3.2",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/VisualStudioExptTeam/vsextensions/vscodeintellicode/1.3.2/vspackage",
+    "file": "VisualStudioExptTeam.vscodeintellicode-1.3.2.vsix",
+    "bytes": 68159783,
+    "sha256": "db37b1c97d58283e6382db2f0f1effcf796e87959eef5cacf9746555c372c1fb",
+    "downloaded": "2026-11-21T21:54:13.937Z"
+  },
+  {
+    "id": "ms-vscode.cpptools-themes",
+    "version": "2.0.0",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-vscode/vsextensions/cpptools-themes/2.0.0/vspackage",
+    "file": "ms-vscode.cpptools-themes-2.0.0.vsix",
+    "bytes": 238611,
+    "sha256": "61603952c03e720bc8ebab81f5df6c9b08219aca9fdef64f14da5208af832717",
+    "downloaded": "2026-11-21T21:54:14.223Z"
+  },
+  {
+    "id": "ms-vscode.cpptools-extension-pack",
+    "version": "1.5.1",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/ms-vscode/vsextensions/cpptools-extension-pack/1.5.1/vspackage",
+    "file": "ms-vscode.cpptools-extension-pack-1.5.1.vsix",
+    "bytes": 8270,
+    "sha256": "e639affc29ee00cc06f1ab2f5b6896f23f37ee57672d9deb25241b36c36f3743",
+    "downloaded": "2026-11-21T21:54:14.396Z"
+  },
+  {
+    "id": "redhat.java",
+    "version": "1.59.2026112008",
+    "platform": "darwin-arm64",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/redhat/vsextensions/java/1.59.2026112008/vspackage?targetPlatform=darwin-arm64",
+    "file": "redhat.java-1.59.2026112008@darwin-arm64.vsix",
+    "bytes": 132937920,
+    "sha256": "d33b5d967c497794632866f91d18481e53898b37b825c348eeb8640a714e574f",
+    "downloaded": "2026-11-21T21:54:33.461Z"
+  },
+  {
+    "id": "MS-CEINTL.vscode-language-pack-zh-hans",
+    "version": "1.131.2026090407",
+    "platform": "universal",
+    "url": "https://marketplace.visualstudio.com/_apis/public/gallery/publishers/MS-CEINTL/vsextensions/vscode-language-pack-zh-hans/1.131.2026090407/vspackage",
+    "file": "MS-CEINTL.vscode-language-pack-zh-hans-1.131.2026090407.vsix",
+    "bytes": 686413,
+    "sha256": "0b97f2b719b0c7988bdaff8f3e023c3422feeff0db56379abfaf0c31fe17ef83",
+    "downloaded": "2026-11-21T21:54:33.917Z"
+  }
+]

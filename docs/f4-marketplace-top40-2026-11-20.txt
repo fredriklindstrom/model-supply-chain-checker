@@ -1,0 +1,40 @@
+1 | ms-python.python | domainVerified | 2026.11.2026110601 | 246249114 
+2 | ms-python.vscode-pylance | domainVerified | 2026.4.101 | 212854982 
+3 | ms-python.debugpy | domainVerified | 2026.7.13161024 | 151640087 
+4 | ms-toolsai.jupyter | domainVerified | 2026.6.2026071501 | 111573824 
+5 | ms-vscode.cpptools | domainVerified | 1.35.6 | 107285422 
+6 | ms-toolsai.jupyter-keymap | domainVerified | 1.1.2 | 91138369 
+7 | ms-toolsai.jupyter-renderers | domainVerified | 1.3.2025062701 | 90339692 
+8 | ritwickdey.LiveServer |  | 5.7.10 | 84643068 
+9 | GitHub.copilot-chat | domainVerified | 0.48.1 | 79383787 
+10 | GitHub.copilot | domainVerified | 1.388.0 | 74938547 
+11 | esbenp.prettier-vscode | domainVerified | 12.4.0 | 73089695 
+12 | ms-toolsai.vscode-jupyter-cell-tags | domainVerified | 0.1.9 | 71626487 
+13 | ms-toolsai.vscode-jupyter-slideshow | domainVerified | 0.1.6 | 71551435 
+14 | ms-python.vscode-python-envs | domainVerified | 1.45.2026112001 | 65922010 
+15 | ms-vscode.cmake-tools | domainVerified | 1.26.0 | 65294161 
+16 | VisualStudioExptTeam.vscodeintellicode | domainVerified | 1.3.2 | 62740360 
+17 | ms-vscode.cpptools-themes | domainVerified | 2.0.0 | 61777678 
+18 | ms-vscode.cpptools-extension-pack | domainVerified | 1.5.1 | 59865335 
+19 | redhat.java | domainVerified | 1.59.2026112008 | 58791616 
+20 | MS-CEINTL.vscode-language-pack-zh-hans | domainVerified | 1.131.2026090407 | 57344526 
+21 | eamodio.gitlens | domainVerified | 2026.11.201420 | 54044371 
+22 | vscjava.vscode-java-debug | domainVerified | 0.60.2026110205 | 53980380 
+23 | dbaeumer.vscode-eslint | domainVerified | 3.0.34 | 53942001 
+24 | ms-azuretools.vscode-docker | domainVerified | 2.0.0 | 53358473 
+25 | vscjava.vscode-maven | domainVerified | 0.46.0 | 49987345 
+26 | vscjava.vscode-java-test | domainVerified | 0.47.0 | 48559824 
+27 | vscjava.vscode-java-dependency | domainVerified | 0.27.2026092100 | 48101228 
+28 | vscjava.vscode-java-pack | domainVerified | 0.31.2026101207 | 47731227 
+29 | VisualStudioExptTeam.intellicode-api-usage-examples | domainVerified | 0.2.9 | 47213235 
+30 | twxs.cmake |  | 0.0.17 | 46889046 
+31 | ms-dotnettools.csharp | domainVerified | 11.9.41 | 44484410 
+32 | formulahendry.code-runner |  | 0.12.2 | 42879608 
+33 | ms-vscode-remote.remote-containers | domainVerified | 0.479.0 | 42833770 
+34 | ms-vscode-remote.remote-wsl | domainVerified | 1.104.7 | 41374417 
+35 | ms-vscode-remote.remote-ssh | domainVerified | 0.129.2026100915 | 38771950 
+36 | GitHub.vscode-pull-request-github | domainVerified | 0.181.2026112004 | 37567448 
+37 | ms-vscode-remote.remote-ssh-edit | domainVerified | 0.87.0 | 36585394 
+38 | PKief.material-icon-theme |  | 5.40.0 | 36289699 
+39 | ms-dotnettools.vscode-dotnet-runtime | domainVerified | 3.2.0 | 31495058 
+40 | ms-vscode.remote-explorer | domainVerified | 0.6.2026100809 | 31161941 

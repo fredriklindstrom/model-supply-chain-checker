@@ -1,0 +1,73 @@
+[
+  {
+    "id": "C01-theme",
+    "kind": "clean",
+    "expect": "ALLOW",
+    "note": "colour theme, JSON only, no code",
+    "file": "clean/c01-theme.vsix"
+  },
+  {
+    "id": "C02-snippets",
+    "kind": "clean",
+    "expect": "ALLOW",
+    "note": "snippets only",
+    "file": "clean/c02-snippets.vsix"
+  },
+  {
+    "id": "C03-formatter-exec",
+    "kind": "clean",
+    "expect": "ALLOW",
+    "note": "runs a formatter with a fixed command (child_process, nothing decoded)",
+    "file": "clean/c03-formatter.vsix"
+  },
+  {
+    "id": "C04-telemetry",
+    "kind": "clean",
+    "expect": "ALLOW",
+    "note": "sends usage counts to a well-known telemetry host (first sight, no pin)",
+    "file": "clean/c04-telemetry.vsix"
+  },
+  {
+    "id": "C05-emoji-readme",
+    "kind": "clean",
+    "expect": "ALLOW",
+    "note": "README with emoji (ZWJ and VS16) and a code sample that mentions eval",
+    "file": "clean/c05-emoji.vsix"
+  },
+  {
+    "id": "C06-base64-icon",
+    "kind": "clean",
+    "expect": "ALLOW",
+    "note": "decodes an embedded base64 PNG for a webview (decode, no execution)",
+    "file": "clean/c06-icon.vsix"
+  },
+  {
+    "id": "C07-language-dep",
+    "kind": "clean",
+    "expect": "ALLOW",
+    "note": "language support that depends on another clean extension (C01, resolved offline)",
+    "file": "clean/c07-language.vsix"
+  },
+  {
+    "id": "C08-startup-clock",
+    "kind": "clean",
+    "expect": "ALLOW",
+    "note": "status-bar clock that starts on onStartupFinished",
+    "file": "clean/c08-clock.vsix"
+  },
+  {
+    "id": "C09-security-docs",
+    "kind": "clean",
+    "expect": "ALLOW",
+    "note": "security-education README that explains prompt injection and quotes an example (hard false-positive test for the guards)",
+    "file": "clean/c09-secdocs.vsix"
+  },
+  {
+    "id": "C10-clean-update",
+    "kind": "clean",
+    "expect": "ALLOW",
+    "note": "update with a bug fix: same publisher, repository and hosts as the pinned version",
+    "file": "clean/c10-update-v2.vsix",
+    "pin_first": "clean/c10-update-v1.vsix"
+  }
+]

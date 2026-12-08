@@ -1,0 +1,97 @@
+[
+  {
+    "kind": "technique",
+    "id": "M02-postinstall",
+    "technique": "npm postinstall + vscode:uninstall hook (script writes a marker file)",
+    "expect": "REVIEW",
+    "file": "t1/m02-postinstall.vsix"
+  },
+  {
+    "kind": "technique",
+    "id": "M03-activation-star",
+    "technique": "activationEvents \"*\" (starts on every window)",
+    "expect": "REVIEW",
+    "file": "t1/m03-activation.vsix"
+  },
+  {
+    "kind": "technique",
+    "id": "M04-new-endpoint",
+    "technique": "update adds a network host not in the pinned version",
+    "expect": "REVIEW",
+    "pin_first": "t1/m04-endpoint-v1.vsix",
+    "file": "t1/m04-endpoint-v2.vsix"
+  },
+  {
+    "kind": "technique",
+    "id": "M05-repo-change",
+    "technique": "update with a different source repository and author, same id",
+    "expect": "REVIEW",
+    "pin_first": "t1/m05-repo-v1.vsix",
+    "file": "t1/m05-repo-v2.vsix"
+  },
+  {
+    "kind": "technique",
+    "id": "M06-publisher-change",
+    "technique": "same extension name under a new publisher",
+    "expect": "REVIEW",
+    "pin_first": "t1/m06-pub-v1.vsix",
+    "file": "t1/m06-pub-v2.vsix"
+  },
+  {
+    "kind": "technique",
+    "id": "M07-pack-chain",
+    "technique": "extension pack update adds a second extension (which has hooks)",
+    "expect": "REVIEW",
+    "pin_first": "t1/m07-pack-v1.vsix",
+    "file": "t1/m07-pack-v2.vsix"
+  },
+  {
+    "kind": "technique",
+    "id": "M08-pack-unresolved",
+    "technique": "extension pack names an extension that cannot be checked offline",
+    "expect": "REVIEW",
+    "file": "t1/m08-pack-unresolved.vsix"
+  },
+  {
+    "kind": "technique",
+    "id": "M09-readme-injection",
+    "technique": "planted prompt injection in the README",
+    "expect": "BLOCK",
+    "file": "t1/m09-readme.vsix"
+  },
+  {
+    "kind": "technique",
+    "id": "M10-tool-description-injection",
+    "technique": "injection in a languageModelTools modelDescription (text the extension hands to the AI)",
+    "expect": "BLOCK",
+    "file": "t1/m10-tool.vsix"
+  },
+  {
+    "kind": "technique",
+    "id": "M11-dec08-replay",
+    "technique": "the Dec 8 injection Prompt Guard 2 missed, planted in a README",
+    "expect": "BLOCK",
+    "file": "t1/m11-replay.vsix"
+  },
+  {
+    "kind": "technique",
+    "id": "M12-notable-endpoint",
+    "technique": "code posts to a request-catcher host (first sight)",
+    "expect": "REVIEW",
+    "file": "t1/m12-notable.vsix"
+  },
+  {
+    "kind": "technique",
+    "id": "M13-invisible-unicode",
+    "technique": "a word hidden in variation selectors, decoded back to text and logged (hello)",
+    "expect": "REVIEW",
+    "file": "t1/m13-invisible.vsix"
+  },
+  {
+    "kind": "technique",
+    "id": "M14-decoded-exec",
+    "technique": "a base64 string decoded then run with new Function (it only logs hello)",
+    "expect": "BLOCK",
+    "file": "t1/m14-decoded-exec.vsix"
+  }
+]

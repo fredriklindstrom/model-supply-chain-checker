@@ -1,0 +1,19 @@
+{
+  "_format": 1,
+  "pins": {
+    "t1-m05.markdown-tidy": {
+      "id": "t1-m05.markdown-tidy",
+      "version": "1.0.0",
+      "sha256": "8df8e27fa5f481b5cad5f873e936fedac69896cd142abe4ef2be0012e848edbf",
+      "publisher": "t1-m05",
+      "repository": "https://github.com/t1-m05/markdown-tidy",
+      "author": "t1-m05",
+      "endpoints": [],
+      "dependencies": [],
+      "verdict": "ALLOW",
+      "reason": "nothing found",
+      "pinnedAt": "2026-11-21T11:12:56.807Z",
+      "by": "suite setup (rules-only pin of the previous version)"
+    }
+  }
+}

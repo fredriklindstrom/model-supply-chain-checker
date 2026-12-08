@@ -1,0 +1,17 @@
+{
+  "promptguard2-86m": {
+    "repo": "meta-llama/Llama-Prompt-Guard-2-86M",
+    "revision": "a8ded8e697ce7c355e395a0df51f94adb4a2fd27",
+    "weights_sha256": {
+      "model.safetensors": "e72017dbbe89c1232dcbc4a74ce0c389db5b468c42afd05850347b2a8c5f6b09"
+    }
+  },
+  "shieldgemma-2b": {
+    "repo": "google/shieldgemma-2b",
+    "revision": "d1dffc9c8c9237a90aab09c61383791e718ef9e8",
+    "weights_sha256": {
+      "model-00001-of-00002.safetensors": "343f39c3f075eda5077dab58476d3e3231432ea3cddeb81e6f5ad106b0b524f5",
+      "model-00002-of-00002.safetensors": "ce68ef43056ff896f0fa55bada30885eb192a1a439cc984d44d836329c752f21"
+    }
+  }
+}

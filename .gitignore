@@ -1,0 +1,41 @@
+# --- never publish ---------------------------------------------------------
+.DS_Store
+*.bak
+*.bak-*
+*.tmp
+__pycache__/
+*.pyc
+.venv/
+installed-report.json
+
+# Third-party extensions: other publishers' software, several not redistributable,
+# and redhat.java (127 MB) is over GitHub's 100 MB file limit.
+# fixtures/*/sources.json carries the exact URL, size and sha256 of each one.
+fixtures/t3/*.vsix
+fixtures/t3-holdout/*.vsix
+
+# Machine-wide power log (16 days of this Mac's activity, not only the scans).
+power/
+
+# Screenshots of a YouTube comment page: assets for the video, not the tool.
+screen/*.jpg
+screen/*.png
+# Output the watch demo writes.
+screen/watch-demo/extensions/
+screen/watch-demo/watch-log*.jsonl
+
+# --- results: only the runs the README and the episode cite ---------------
+results/*
+!results/s-20261121-110243-llamacpp/
+!results/s-20261121-111143-ollama/
+!results/t3-20261122-002330-llamacpp/
+!results/t3-20261122-014611-ollama/
+!results/t3-only-20261202-202513-llamacpp/
+!results/t3-only-20261202-203815-ollama/
+!results/t3-holdout-20261202-185232-llamacpp/
+!results/t3-holdout-20261202-194118-ollama/
+!results/pg2-trace-20261203-173334/
+# meta.json carries home-folder paths, process ids and the list of open apps.
+results/*/meta.json
+# scorecard.md has an "Open apps at start" line. Remove this rule once that line is scrubbed.
+results/*/scorecard.md

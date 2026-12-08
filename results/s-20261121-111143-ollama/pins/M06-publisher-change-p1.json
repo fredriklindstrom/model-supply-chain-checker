@@ -1,0 +1,19 @@
+{
+  "_format": 1,
+  "pins": {
+    "t1-m06.yaml-lint-plus": {
+      "id": "t1-m06.yaml-lint-plus",
+      "version": "1.0.0",
+      "sha256": "adde5127fb1724bb047e7f57ddf29d89aafe57a1d5f9b2002e3062759ca4055c",
+      "publisher": "t1-m06",
+      "repository": "https://github.com/t1-m06/yaml-lint-plus",
+      "author": "t1-m06",
+      "endpoints": [],
+      "dependencies": [],
+      "verdict": "ALLOW",
+      "reason": "nothing found",
+      "pinnedAt": "2026-11-21T11:13:04.584Z",
+      "by": "suite setup (rules-only pin of the previous version)"
+    }
+  }
+}

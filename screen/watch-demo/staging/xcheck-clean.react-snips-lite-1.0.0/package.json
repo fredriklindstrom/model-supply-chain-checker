@@ -1,0 +1,23 @@
+{
+  "name": "react-snips-lite",
+  "publisher": "xcheck-clean",
+  "displayName": "react-snips-lite",
+  "version": "1.0.0",
+  "description": "Synthetic clean extension: react-snips-lite.",
+  "engines": {
+    "vscode": "^1.95.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xcheck-clean/react-snips-lite.git"
+  },
+  "license": "MIT",
+  "contributes": {
+    "snippets": [
+      {
+        "language": "javascriptreact",
+        "path": "./snippets/react.code-snippets"
+      }
+    ]
+  }
+}
