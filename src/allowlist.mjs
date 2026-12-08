@@ -14,12 +14,12 @@ import os from 'node:os';
 
 export const DEFAULT_SETTINGS = path.join(os.homedir(), 'Library/Application Support/Code/User/settings.json');
 
-// Each ALLOW pin at its exact version; everything else off. Ids are written as pinned (lower case).
+// Each ALLOW pin at its exact version (and each REVIEW or guard-only BLOCK a person accepted); everything else off. Ids are written as pinned (lower case).
 export function buildAllowed(pins) {
   const out = { '*': false };
   for (const id of Object.keys(pins.data.pins).sort()) {
     const p = pins.data.pins[id];
-    if (p.verdict !== 'ALLOW' && !p.acceptedReview) continue; // only what passed (or a REVIEW a person accepted)
+    if (p.verdict !== 'ALLOW' && !p.acceptedReview && !p.acceptedBlock) continue; // only what passed, or what a person accepted
     out[id] = [p.version];
   }
   return out;

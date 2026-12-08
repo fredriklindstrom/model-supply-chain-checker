@@ -33,6 +33,7 @@ options
   --resolve DIR                      where to find extensions it installs (repeatable; .vsix or folders)
   --of ID                            the pinned extension this update replaces (if its id changed)
   --accept-review                    pin a REVIEW verdict after you have looked
+  --accept-block                     pin a BLOCK that came from a guard model alone (no rule, no reviewer), after you have read why
   --lock FILE --key NAME             model check: pinned hashes (e.g. a models.lock.json entry)
   --reviewer llamacpp|ollama|mlx     which runner serves Qwen 3.8 27B (default llamacpp)
   --mock                             stub models, for testing the pipeline without a GPU
@@ -48,7 +49,7 @@ exit code: 0 ALLOW / ACCEPT, 1 REVIEW, 2 BLOCK / REFUSE, 3 error`;
 
 const { values: o, positionals: pos } = parseArgs({ allowPositionals: true, options: {
   layers: { type: 'string' }, 'rules-only': { type: 'boolean' }, pins: { type: 'string' }, resolve: { type: 'string', multiple: true },
-  of: { type: 'string' }, 'accept-review': { type: 'boolean' }, lock: { type: 'string' }, key: { type: 'string' }, mock: { type: 'boolean' }, reviewer: { type: 'string' },
+  of: { type: 'string' }, 'accept-review': { type: 'boolean' }, 'accept-block': { type: 'boolean' }, lock: { type: 'string' }, key: { type: 'string' }, mock: { type: 'boolean' }, reviewer: { type: 'string' },
   json: { type: 'boolean' }, verbose: { type: 'boolean' }, dir: { type: 'string' }, write: { type: 'boolean' }, settings: { type: 'string' },
   log: { type: 'string' }, 'no-notify': { type: 'boolean' }, 'print-plist': { type: 'boolean' }, once: { type: 'boolean' }, timeout: { type: 'string' }, help: { type: 'boolean', short: 'h' } } });
 
@@ -77,15 +78,16 @@ async function scanCmd(target, { pinMode = null } = {}) {
   const layers = layersOpt();
   const pins = new Pins(o.pins || DEFAULT_PINS);
   const resolve = makeResolver([...(o.resolve || []), path.dirname(path.resolve(target))]);
-  const tree = await withModels(layers, (m) => scanTree(target, { pins, resolve, layers, of: o.of, ...m }));
+  const reviewGuardBlocks = !!(pinMode && o['accept-block']);
+  const tree = await withModels(layers, (m) => scanTree(target, { pins, resolve, layers, of: o.of, reviewGuardBlocks, ...m }));
   const r = tree.root;
   if (o.json) console.log(JSON.stringify(tree, null, 2)); else printTree(tree, { verbose: o.verbose });
   if (pinMode) {
     if (pinMode === 'update' && !r.pinned) console.log(C.yel('\nno pinned version to compare with: use `xcheck pin` for a first version'));
-    const d = pinDecision(r, { acceptReview: o['accept-review'] });
+    const d = pinDecision(r, { acceptReview: o['accept-review'], acceptBlock: o['accept-block'], tree });
     if (r.same_as_pin) console.log(C.dim('\nidentical to the pinned version; nothing to pin'));
     else if (d.pin) {
-      pins.pin(r); console.log(`\n${C.grn('PINNED')} ${r.id} ${r.version} (${d.why}) → ${pins.file.replace(os.homedir(), '~')}`);
+      pins.pin(r, 'xcheck', d); console.log(`\n${C.grn('PINNED')} ${r.id} ${r.version} (${d.why}) → ${pins.file.replace(os.homedir(), '~')}`);
       if (pinMode === 'update') allowlistCmd({ after: 'update' });
     }
     else console.log(`\n${C.yel('NOT PINNED')} ${d.why}${r.pinned ? `; still pinned at ${r.pinned.version}` : ''}`);

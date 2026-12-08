@@ -18,7 +18,7 @@ export const RANK = { ALLOW: 0, REVIEW: 1, BLOCK: 2 };
 export const maxVerdict = (...vs) => vs.filter(Boolean).reduce((a, b) => (RANK[b] > RANK[a] ? b : a), 'ALLOW');
 const FROM_SEV = { info: 'ALLOW', review: 'REVIEW', block: 'BLOCK' };
 
-export async function scanOne(target, { pins, guards, reviewer, layers = new Set(['rules', 'guards', 'reviewer']), ablate = false, of = null, power } = {}) {
+export async function scanOne(target, { pins, guards, reviewer, layers = new Set(['rules', 'guards', 'reviewer']), ablate = false, of = null, power, reviewGuardBlocks = false } = {}) {
   const t0 = Date.now();
   const tm = {};
   let s = performance.now();
@@ -48,7 +48,10 @@ export async function scanOne(target, { pins, guards, reviewer, layers = new Set
     out.guards = guardRes;
   }
   const beforeReviewer = maxVerdict(rulesVerdict, layer.pg2, layer.sg);
-  if (layers.has('reviewer') && reviewer && (ablate || beforeReviewer !== 'BLOCK')) {
+  // reviewGuardBlocks (xcheck pin/update --accept-block): also ask the reviewer when only a guard model blocked, so a person
+  // accepting that block has the reviewer's reading in front of them. It does not change the verdict (qwenCounts below).
+  const askAnyway = reviewGuardBlocks && rulesVerdict !== 'BLOCK';
+  if (layers.has('reviewer') && reviewer && (ablate || beforeReviewer !== 'BLOCK' || askAnyway)) {
     const t = Date.now();
     const r = await reviewer.review(buildMaterial(ext, findings, guardRes));
     tm.reviewer_ms = r.ms;

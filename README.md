@@ -94,6 +94,16 @@ xcheck model <file|folder>         model downloads: safetensors and GGUF only, p
 xcheck autoupdate                  how to switch VS Code extension auto-update off
 ```
 
+### When it blocks something you trust
+
+A BLOCK that came from a guard model alone is the false-alarm shape the held-out test found: java-debug was blocked because Prompt Guard 2 scored the tool name "Remove Java Breakpoints" at 0.609. Read why it blocked. If you judge it a false alarm, pin it anyway:
+
+```bash
+node bin/xcheck.mjs pin vscjava.vscode-java-debug-0.60.2026110205.vsix --accept-block
+```
+
+`--accept-block` works only when no rule said BLOCK anywhere in the chain and the reviewer, which is asked first, said ALLOW for every extension a guard model blocked. A block from the rules cannot be accepted this way. The verdict stays BLOCK; the pin records that a person accepted it (`acceptedBlock`), and `allowlist --write` puts it on VS Code's list. If the rest of the chain is REVIEW (java-test and java-pack, for example), add `--accept-review` once you have looked. `test/accept-block.mjs` replays every BLOCK in the published runs: the three Java false alarms and C09 can be accepted, every planted attack is refused.
+
 Exit codes: 0 ALLOW or ACCEPT, 1 REVIEW, 2 BLOCK or REFUSE, 3 error. Pins go to `~/.xcheck/pins.json` unless you pass `--pins` or set `XCHECK_PINS`.
 
 ### The model layers
@@ -115,6 +125,7 @@ Other settings: `HF_HUB_CACHE` (where the cache lives), `XCHECK_DEVICE` (guards,
 node test/rules-regression.mjs     # 23 cases: the retuned rules still catch the attack shapes
 node test/zip-limits.mjs           # the zip-bomb guards still fire after the size limits were raised
 node test/allowlist-watch.mjs      # allowlist --write and the watcher, against temp folders only
+node test/accept-block.mjs         # which saved BLOCKs a person may accept, and the pin/allowlist path, mock models
 node bin/t4-demo.mjs               # the model-download check on dummy files
 ```
 
@@ -125,7 +136,7 @@ The full suites (`bin/run-suite.mjs`, `bin/run-t3.mjs`) need the models above an
 ## Limits, stated plainly
 
 - In-sample tuning. The two retuned rules saw the top 20 before they were frozen. The held-out ten are the fairer test, and ten is a small number.
-- One guard-model false alarm can block a whole extension pack. The rules stayed frozen for this release, so that is how it behaves today.
+- One guard-model false alarm can block a whole extension pack. The rules and thresholds are frozen as published, so that is still how it scores today; `--accept-block` lets you accept such a block after reading why. The scoring fix (the name and its description together) waits for a fresh held-out set before it goes in.
 - The decoded-then-run rule follows a value through one variable within 800 characters. A decoder further from the call is missed (`test/rules-regression.mjs` records this as a known limit).
 - The endpoint rule reads version strings like `1.0.0.0` as IP addresses. Those land in REVIEW, never BLOCK.
 - Ollama has no switch to stop prompt-prefix cache reuse; llama.cpp runs with `cache_prompt: false`.
